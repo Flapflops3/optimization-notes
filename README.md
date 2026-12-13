@@ -34,3 +34,5 @@ python -m unittest discover -s tests -v
 查看 `results/optimization/summary.json` 和 `convergence.png`。`--output` 可以指定输出目录。
 
 这些实现是教学用简化搜索：部分方法省略了标准算法中的历史最优维护或调度机制，不能视为论文复现。不同函数上的数值也不能直接比较；程序完成迭代并不等于找到了全局最优。
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>

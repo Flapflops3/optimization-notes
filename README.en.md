@@ -30,3 +30,5 @@ python -m unittest discover -s tests -v
 Results are saved to `results/optimization/summary.json` and `convergence.png`. Set `--output` to change the destination.
 
 These are simplified teaching implementations, not paper reproductions. Some omit mechanisms such as historical personal-best tracking or parameter schedules. Scores from different objectives are not directly comparable, and completing an iteration budget does not establish convergence to a global optimum.
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>
