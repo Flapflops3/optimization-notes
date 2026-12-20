@@ -1,3 +1,5 @@
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong> <a href="README.en.md">(extended notes)</a></p>
+
 ![Optimization Notes · A map looking for a shortcut](.github/cover.png)
 
 **Optimization Notes** follows two kinds of search. Trace a route through a set of cities, then watch candidate solutions move across a mathematical surface. Use a fixed seed to replay an experiment and inspect each update

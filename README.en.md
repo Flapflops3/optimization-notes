@@ -1,6 +1,6 @@
-# Optimization Notes
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[Chinese edition](README.zh-CN.md)
+# Optimization Notes
 
 How many ways can a traveling salesperson visit a set of cities? Where should a search move on a two-dimensional surface? These small experiments explore candidate representations, fitness evaluation, selection and position updates. They are intended for studying search behavior, rather than ranking algorithms.
 

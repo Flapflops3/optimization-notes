@@ -1,6 +1,6 @@
-# 数值优化实验 · Optimization Notes
+<p align="center"><strong>简体中文</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[English](README.en.md)
+# 数值优化实验 · Optimization Notes
 
 一条旅行商路线可以有多少种走法？一个二维函数的低点该往哪里找？这个项目用小规模实验观察搜索策略如何更新候选解，以及随机性如何影响结果。目的在于理解编码、适应度、选择与位置更新，而不是给算法排性能名次。
 
